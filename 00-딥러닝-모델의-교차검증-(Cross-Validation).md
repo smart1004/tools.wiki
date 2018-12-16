@@ -6,6 +6,8 @@
 https://tensorflow.blog/%EB%A8%B8%EC%8B%A0-%EB%9F%AC%EB%8B%9D%EC%9D%98-%EB%AA%A8%EB%8D%B8-%ED%8F%89%EA%B0%80%EC%99%80-%EB%AA%A8%EB%8D%B8-%EC%84%A0%ED%83%9D-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98-%EC%84%A0%ED%83%9D-3/
 
 
+https://towardsdatascience.com/classify-butterfly-images-with-deep-learning-in-keras-b3101fe0f98
+
 https://3months.tistory.com/321  
 
 https://www.kaggle.com/stefanie04736/simple-keras-model-with-k-fold-cross-validation  
