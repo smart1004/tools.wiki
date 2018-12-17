@@ -1,0 +1,1 @@
+https://stackoverflow.com/questions/30924664/how-to-manage-sys-path-globally-in-pycharm
