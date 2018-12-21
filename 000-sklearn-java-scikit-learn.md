@@ -1,6 +1,16 @@
+ㅇ pmml 만들기   
+https://github.com/jpmml/sklearn2pmml   
+
+https://jar-download.com/artifacts/org.jpmml/jpmml-sklearn    
+
+ㅇ 자바에서 사용하기  
+jpmml-evaluator
+http://archive.is/lwOQQ    1.7
+------
+
 https://github.com/jpmml/sklearn2pmml/issues/75   
 
-https://jar-download.com/artifacts/org.jpmml/jpmml-sklearn
+
 
 
 https://scikit-learn.org/stable/related_projects.html
