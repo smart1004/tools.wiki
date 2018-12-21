@@ -1,3 +1,5 @@
+https://loads.pickle.me.uk/2016/04/04/deploying-a-scikit-learn-classifier-to-production/
+
 https://www.analyticsvidhya.com/blog/2017/09/machine-learning-models-as-apis-using-flask/
 
 http://queirozf.com/entries/example-project-template-serve-a-scikit-learn-model-via-a-flask-api
