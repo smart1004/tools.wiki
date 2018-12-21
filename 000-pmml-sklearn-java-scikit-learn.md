@@ -10,6 +10,8 @@ jpmml-evaluator
 http://archive.is/lwOQQ    1.7   
 
 ------
+https://groups.google.com/forum/#!topic/jpmml/Z4e9ziK4CS8
+
 
 https://github.com/jpmml/sklearn2pmml/issues/75   
 
