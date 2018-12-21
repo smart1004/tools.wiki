@@ -11,6 +11,8 @@ http://archive.is/lwOQQ    1.7
 
 https://github.com/jpmml/sklearn2pmml/issues/75   
 
+https://www.datacamp.com/community/tutorials/machine-learning-models-api-python
+
 
 Use need something like [Flask](http://flask.pocoo.org/) to expose and API with the model pre-loaded in memory 
 https://towardsdatascience.com/a-flask-api-for-serving-scikit-learn-models-c8bcdaa41daa
