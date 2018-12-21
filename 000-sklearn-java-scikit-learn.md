@@ -3,6 +3,10 @@ scikit-learn
 -**** 
 https://github.com/jpmml/jpmml-sklearn
 
+https://github.com/jpmml/sklearn2pmml
+
+https://www.slideshare.net/VilluRuusmann/converting-scikitlearn-to-pmml
+
 
 
 Model export for production   
