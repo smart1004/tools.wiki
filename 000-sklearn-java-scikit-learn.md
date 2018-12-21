@@ -1,4 +1,9 @@
+Converting Scikit-Learn to PMML
+https://www.slideshare.net/VilluRuusmann/converting-scikitlearn-to-pmml
+
+- ***
 https://henning.kropponline.de/2015/09/06/jpmml-example-random-forest/
+
 
 https://groups.google.com/forum/?hl=ko#!topic/jpmml/WGzjKCHz0sU
 
