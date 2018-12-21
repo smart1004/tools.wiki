@@ -1,9 +1,27 @@
+https://henning.kropponline.de/2015/09/06/jpmml-example-random-forest/
+
+
+================================================================
+
+
+https://jar-download.com/artifacts/org.jpmml/jpmml-sklearn
+
+https://henning.kropponline.de/2015/09/06/jpmml-example-random-forest/
+
+https://files.knime.com/sites/default/files/inline-images/02_approved_knime_2016_final.pdf
+
+
+https://www.kaggle.com/getting-started/6602
 
 scikit-learn
 -**** 
 https://github.com/jpmml/jpmml-sklearn
 
+https://github.com/jpmml
+
 https://github.com/jpmml/sklearn2pmml
+
+
 
 https://www.slideshare.net/VilluRuusmann/converting-scikitlearn-to-pmml
 
