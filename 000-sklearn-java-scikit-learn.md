@@ -1,11 +1,21 @@
 
 scikit-learn
 
-
 https://github.com/jpmml/jpmml-sklearn
 
 
 
+Model export for production   
+https://scikit-learn.org/stable/related_projects.html   
+
+sklearn-pmml Serialization of (some) scikit-learn estimators into PMML.
+sklearn2pmml Serialization of a wide variety of scikit-learn estimators and transformers into PMML with the help of JPMML-SkLearn library.
+sklearn-porter Transpile trained scikit-learn models to C, Java, Javascript and others.
+sklearn-compiledtrees Generate a C++ implementation of the predict function for decision trees (and ensembles) trained by sklearn. Useful for latency-sensitive production environments.
+
+
+
+sklearn-porter
 
 Scikit-learn user guide
 https://scikit-learn.org/0.19/_downloads/scikit-learn-docs.pdf
