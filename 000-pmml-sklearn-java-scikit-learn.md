@@ -1,3 +1,5 @@
+https://github.com/hkropp/jpmml-iris-example
+
 
 ㅇ pmml 만들기   
 https://github.com/jpmml/sklearn2pmml   
