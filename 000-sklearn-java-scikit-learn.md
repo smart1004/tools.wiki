@@ -1,3 +1,5 @@
+Flask model pre-loaded in memory
+
 
 ㅇ pmml 만들기   
 https://github.com/jpmml/sklearn2pmml   
