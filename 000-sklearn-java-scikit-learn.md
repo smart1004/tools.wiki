@@ -1,3 +1,5 @@
+https://github.com/jpmml/sklearn2pmml/issues/75   
+
 https://jar-download.com/artifacts/org.jpmml/jpmml-sklearn
 
 - ***
