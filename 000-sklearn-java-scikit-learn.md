@@ -2,7 +2,10 @@ https://github.com/jpmml/sklearn2pmml/issues/75
 
 https://jar-download.com/artifacts/org.jpmml/jpmml-sklearn
 
-- ***
+
+https://scikit-learn.org/stable/related_projects.html
+
+- ***   
 https://henning.kropponline.de/2015/09/06/jpmml-example-random-forest/   
 
 https://groups.google.com/forum/?hl=ko#!topic/jpmml/WGzjKCHz0sU   
