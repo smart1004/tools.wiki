@@ -8,3 +8,8 @@ https://www.oracle.com/technetwork/java/javase/downloads/java-archive-downloads-
 
 https://www.eclipse.org/downloads/packages/release/mars/sr1-rc3
 
+Mars SR1-RC3
+eclipse-jee-mars-1-RC3-win32-x86_64.zip
+http://mirror.neu.edu.cn/eclipse/technology/epp/downloads/release/mars/SR1-RC3/
+
+https://www.eclipse.org/downloads/packages/release
