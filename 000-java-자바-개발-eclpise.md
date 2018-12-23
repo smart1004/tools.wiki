@@ -4,6 +4,8 @@ Build id: 20180917-1800
 OS: Windows 7, v.6.1, x86_64 / win32
 Java version: 1.8.0_152
 
+https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/2018-09/R/eclipse-java-2018-09-win32-x86_64.zip&mirror_id=1248   
+
 
 자바 개발 eclpise 환경설정
 https://m.blog.naver.com/PostView.nhn?blogId=wideeyed&logNo=221018884225&proxyReferer=https%3A%2F%2Fwww.google.com%2F
