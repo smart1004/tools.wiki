@@ -1,3 +1,10 @@
+Eclipse IDE for Java Developers
+Version: 2018-09 (4.9.0)
+Build id: 20180917-1800
+OS: Windows 7, v.6.1, x86_64 / win32
+Java version: 1.8.0_152
+
+
 자바 개발 eclpise 환경설정
 https://m.blog.naver.com/PostView.nhn?blogId=wideeyed&logNo=221018884225&proxyReferer=https%3A%2F%2Fwww.google.com%2F
 
