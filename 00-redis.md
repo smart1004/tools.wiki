@@ -8,7 +8,7 @@ https://www.joinc.co.kr/w/man/12/REDIS/IntroDataType
 
 https://blog.naver.com/seokcrew/221300494588
 
-[Python] Redis rq 를 이용한 간단한 비동기 작업 큐 2    
+[Python] Redis rq 를 이용한 간단한 비동기 작업 큐/분산 작업 큐    
 http://egloos.zum.com/mcchae/v/11261352
 
 [AI][Python][Redis] 실시간 예측용 데이터 핸들링    
