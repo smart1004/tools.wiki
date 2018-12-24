@@ -1,3 +1,8 @@
+ㅇFlask 프로젝트 만들기, 쉽다  
+https://shino1025.blog.me/221364012478  
+
+
+
 https://www.youtube.com/watch?v=s-i6nzXQF3g
 
 [IBM] How to deploy machine learning models into production  
