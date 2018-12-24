@@ -1,6 +1,7 @@
-https://www.pyimagesearch.com/2018/02/05/deep-learning-production-keras-redis-flask-apache/
+최신판   
+https://www.pyimagesearch.com/2018/02/05/deep-learning-production-keras-redis-flask-apache/   
 
-https://www.pyimagesearch.com/2018/01/29/scalable-keras-deep-learning-rest-api/
+https://www.pyimagesearch.com/2018/01/29/scalable-keras-deep-learning-rest-api/   
 
 
 **** 아주 좋은 자료이다.
