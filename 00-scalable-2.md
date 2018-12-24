@@ -1,3 +1,5 @@
+https://www.youtube.com/watch?v=ZIGBMst-8ls
+
 ㅇFlask 프로젝트 만들기, 쉽다  
 https://shino1025.blog.me/221364012478  
 
