@@ -1,6 +1,10 @@
 [IBM] How to deploy machine learning models into production  
 https://www.youtube.com/watch?v=-UYyyeYJAoQ  
 
+PyData Amsterdam 2017  
+Deploying models to production can sometimes be more difficult than developing the model itself.   
+https://www.youtube.com/watch?v=f3I0izerPvc  
+
 https://www.youtube.com/watch?v=MKrPXfvIWoc   
 
 https://hackernoon.com/a-guide-to-scaling-machine-learning-models-in-production-aa8831163846  
