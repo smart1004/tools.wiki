@@ -1,3 +1,6 @@
+https://www.quora.com/How-do-I-deploy-Machine-Learning-Models-as-an-API
+
+
 https://www.youtube.com/watch?v=ZIGBMst-8ls
 
 ㅇFlask 프로젝트 만들기, 쉽다  
