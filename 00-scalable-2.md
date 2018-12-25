@@ -1,3 +1,5 @@
+https://www.quora.com/What-is-the-easiest-way-to-deploy-a-machine-learning-model-say-a-regression-for-production
+
 https://www.quora.com/How-do-I-deploy-Machine-Learning-Models-as-an-API   
 * https://github.com/shabazpatel/xgboost-model-api   
 
