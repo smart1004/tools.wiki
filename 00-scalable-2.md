@@ -1,3 +1,6 @@
+* You could use Jep.
+https://stackoverflow.com/questions/52592107/load-machine-learning-sklearn-models-randomforestclassifier-through-java-and-s
+
 * 아래 가 좋다
 * https://loads.pickle.me.uk/2016/04/04/deploying-a-scikit-learn-classifier-to-production/
 * https://github.com/scikit-learn/scikit-learn/issues/11041
