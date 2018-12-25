@@ -1,5 +1,5 @@
 https://www.quora.com/How-do-I-deploy-Machine-Learning-Models-as-an-API   
-   https://github.com/shabazpatel/xgboost-model-api   
+   // https://github.com/shabazpatel/xgboost-model-api   
 
 
 https://www.youtube.com/watch?v=ZIGBMst-8ls
