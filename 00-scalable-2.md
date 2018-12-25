@@ -5,6 +5,7 @@
 
 ### Jep   
 * https://github.com/ninia/jep/issues/177
+* https://github.com/ninia/jep/wiki/Windows#python-35-and-36-msvc-build-setup
 * https://stackoverflow.com/questions/52830122/java-and-python-integration-using-jep
 * https://stackoverflow.com/questions/52592107/load-machine-learning-sklearn-models-randomforestclassifier-through-java-and-s
 * http://tkyoo.tistory.com/71
