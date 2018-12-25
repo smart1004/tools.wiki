@@ -11,7 +11,8 @@
 * http://tkyoo.tistory.com/71
 * http://nishantgandhi99.blogspot.com/2016/12/java-embedded-python-jep.html
 
-
+* https://m.blog.naver.com/PostView.nhn?blogId=qkr0990&logNo=220612867317&proxyReferer=https%3A%2F%2Fwww.google.com%2F
+* https://www.microsoft.com/en-us/download/confirmation.aspx?id=48159
 
 https://www.quora.com/What-is-the-easiest-way-to-deploy-a-machine-learning-model-say-a-regression-for-production
 
