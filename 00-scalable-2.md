@@ -1,3 +1,4 @@
+* https://loads.pickle.me.uk/2016/04/04/deploying-a-scikit-learn-classifier-to-production/
 * https://github.com/scikit-learn/scikit-learn/issues/11041
 
 https://www.quora.com/What-is-the-easiest-way-to-deploy-a-machine-learning-model-say-a-regression-for-production
