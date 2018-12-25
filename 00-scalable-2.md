@@ -2,6 +2,10 @@
 * https://loads.pickle.me.uk/2016/04/04/deploying-a-scikit-learn-classifier-to-production/
 * https://github.com/scikit-learn/scikit-learn/issues/11041
 
+vs_community_KOR_2015
+
+http://powit.tistory.com/5
+https://yellowtopaz.tistory.com/191
 
 ### Jep   
 * https://github.com/ninia/jep/issues/177
