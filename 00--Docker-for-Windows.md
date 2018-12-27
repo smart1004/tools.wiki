@@ -5,7 +5,7 @@ Docker for Windows
 [Docker] 개발 환경으로써 Docker 이용해 보기 
 * https://blog.naver.com/koys007/221083689383 
 
-Kitematic
+Kitematic 설치
  * https://kji6252.github.io/2017/04/03/windows-docker-install/
 
 
