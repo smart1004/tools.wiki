@@ -1,3 +1,6 @@
+java 1.7버전의 pmmml을 생성할 수 있다
+ * https://pypi.org/project/scikit2pmml/0.0.1/  
+
 https://programtalk.com/python-examples/sklearn2pmml.sklearn2pmml/
 
 https://henning.kropponline.de/2015/09/06/jpmml-example-random-forest/    
