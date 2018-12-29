@@ -1,3 +1,5 @@
+https://readthedocs.org/
+
 SeldonIO > Machine Learning Deployment for Kubernetes
  * https://github.com/SeldonIO
  * https://www.youtube.com/watch?v=pDlapGtecbY
