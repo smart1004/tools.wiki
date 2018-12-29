@@ -1,3 +1,6 @@
+SeldonIO > Machine Learning Deployment for Kubernetes
+ * https://github.com/SeldonIO
+ * https://www.youtube.com/watch?v=pDlapGtecbY
 
 ml-rest sklearn rest
  * https://github.com/apinf/ml-rest
